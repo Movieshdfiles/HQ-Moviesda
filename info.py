@@ -196,7 +196,7 @@ LANDSCAPE_POSTER = is_enabled(environ.get('LANDSCAPE_POSTER', "True"), True)
 # ==============================================================================
 # 7. SHORTENERS & VERIFICATION SYSTEM
 # ==============================================================================
-IS_VERIFY = is_enabled(environ.get('IS_VERIFY', 'Truee'), True)
+IS_VERIFY = is_enabled(environ.get('IS_VERIFY', 'True'), True)
 LOG_VR_CHANNEL = int(environ.get('LOG_VR_CHANNEL', '-1002613678945'))
 VERIFY_IMG = environ.get("VERIFY_IMG", "https://telegra.ph/file/9ecc5d6e4df5b83424896.jpg")
 
@@ -218,8 +218,8 @@ SHORTENER_WEBSITE3 = environ.get("SHORTENER_WEBSITE3", "arolinks.com")
 SHORTENER_API3 = environ.get("SHORTENER_API3", "6d26f83c2a0277380a91c8c2a9c6ea67bcdec0a6")
 
 # Verification Time Gaps (in seconds)
-TWO_VERIFY_GAP = int(environ.get('TWO_VERIFY_GAP', "1200"))       # 20 minutes
-THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "54000"))   # 15 hours
+TWO_VERIFY_GAP = int(environ.get('TWO_VERIFY_GAP', "600"))       # 10 minutes
+THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "660"))   # 11 hours
 
 
 # ==============================================================================
