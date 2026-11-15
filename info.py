@@ -189,15 +189,15 @@ ABOVE_PREVIEW = is_enabled(environ.get('ABOVE_PREVIEW', "True"), True)
 # The Movie Database (TMDB) API Key
 TMDB_API_KEY = environ.get('TMDB_API_KEY', '')
 TMDB_POSTER = is_enabled(environ.get('TMDB_POSTER', "True"), True)
-TMDB_ON_SEARCH = is_enabled(environ.get('TMDB_ON_SEARCH', "False"), False)
+TMDB_ON_SEARCH = is_enabled(environ.get('TMDB_ON_SEARCH', "True"), True)
 LANDSCAPE_POSTER = is_enabled(environ.get('LANDSCAPE_POSTER', "True"), True)
 
 
 # ==============================================================================
 # 7. SHORTENERS & VERIFICATION SYSTEM
 # ==============================================================================
-IS_VERIFY = is_enabled(environ.get('IS_VERIFY', 'False'), False)
-LOG_VR_CHANNEL = int(environ.get('LOG_VR_CHANNEL', '-100'))
+IS_VERIFY = is_enabled(environ.get('IS_VERIFY', 'Truee'), True)
+LOG_VR_CHANNEL = int(environ.get('LOG_VR_CHANNEL', '-1002613678945'))
 VERIFY_IMG = environ.get("VERIFY_IMG", "https://telegra.ph/file/9ecc5d6e4df5b83424896.jpg")
 
 # Tutorial Links
