@@ -85,7 +85,7 @@ UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+-quOgWE6rx01NWE1
 # 3. DATABASE CONFIGURATION (MongoDB)
 # ==============================================================================
 # Primary MongoDB Connection URI & Database details
-DATABASE_URI = environ.get('DATABASE_URI', 'mongodb+srv://sridhar:sridhar@cluster0.a29fiim.mongodb.net/')
+DATABASE_URI = environ.get('DATABASE_URI', 'mongodb+srv://sridharlogavani2003_db_user:QiirusDj2AtRAgvc@cluster0.d4dbezn.mongodb.net/')
 DATABASE_NAME = environ.get('DATABASE_NAME', 'Cluster0')
 COLLECTION_NAME = environ.get('COLLECTION_NAME', 'dreamcinezone_files')
 
@@ -137,8 +137,8 @@ P_TTI_SHOW_OFF = is_enabled(environ.get('P_TTI_SHOW_OFF', "False"), False)
 MAX_BTN = is_enabled(environ.get('MAX_BTN', "True"), True)
 NO_RESULTS_MSG = is_enabled(environ.get("NO_RESULTS_MSG", "True"), True)
 SPELL_CHECK_REPLY = is_enabled(environ.get("SPELL_CHECK_REPLY", "True"), True)
-MELCOW_NEW_USERS = is_enabled(environ.get('MELCOW_NEW_USERS', "False"), False)
-ULTRA_FAST_MODE = is_enabled(environ.get('ULTRA_FAST_MODE'), False)
+MELCOW_NEW_USERS = is_enabled(environ.get('MELCOW_NEW_USERS', "True"), True)
+ULTRA_FAST_MODE = is_enabled(environ.get('ULTRA_FAST_MODE'), True)
 MAINTENANCE = is_enabled(environ.get('MAINTENANCE', "False"), False)
 
 # Captions & Alerts
@@ -148,8 +148,8 @@ IMDB_TEMPLATE = environ.get("IMDB_TEMPLATE", f"{script.IMDB_TEMPLATE_TXT}")
 MSG_ALRT = environ.get('MSG_ALRT', 'Share & Support Us ♥️')
 
 # IMDB Settings
-IMDB = is_enabled(environ.get('IMDB', "True"), False)
-LONG_IMDB_DESCRIPTION = is_enabled(environ.get("LONG_IMDB_DESCRIPTION", "True"), False)
+IMDB = is_enabled(environ.get('IMDB', "True"), True)
+LONG_IMDB_DESCRIPTION = is_enabled(environ.get("LONG_IMDB_DESCRIPTION", "True"), Trute)
 
 # Languages & Media Qualities Seasons
 LANGUAGES = {
@@ -187,7 +187,7 @@ LINK_PREVIEW = is_enabled(environ.get('LINK_PREVIEW', "False"), False)
 ABOVE_PREVIEW = is_enabled(environ.get('ABOVE_PREVIEW', "True"), True)
 
 # The Movie Database (TMDB) API Key
-TMDB_API_KEY = environ.get('TMDB_API_KEY', '')
+TMDB_API_KEY = environ.get('TMDB_API_KEY', 'https://www.themoviedb.org/settings/api')
 TMDB_POSTER = is_enabled(environ.get('TMDB_POSTER', "True"), True)
 TMDB_ON_SEARCH = is_enabled(environ.get('TMDB_ON_SEARCH', "True"), True)
 LANDSCAPE_POSTER = is_enabled(environ.get('LANDSCAPE_POSTER', "True"), True)
