@@ -1,5 +1,5 @@
 class script(object):
-    START_TXT = """<b><u>🚩 🔹 〽️oviesda Linkz 🔹 🚩</u></b>
+    START_TXT = """<b><u>🔹〽️oviesda Linkz🔹</u></b>
 
 <b>ʜᴇʏ {}, {}</b>
 
@@ -7,7 +7,7 @@ class script(object):
 """
 
 
-    GSTART_TXT = """<b>🚩 🔹 〽️oviesda Linkz 🔹 🚩</b>
+    GSTART_TXT = """<b>🔹〽️oviesda Linkz🔹</b>
 
 <b>ʜᴇʏ {},</b>
 
@@ -35,7 +35,7 @@ class script(object):
 </b>"""
 
     ABOUT_TXT = """<b>╭────[ ᴍʏ ᴅᴇᴛᴀɪʟs ]────⍟
-├⍟ Mʏ Nᴀᴍᴇ : <a href=https://t.me/{}>{}</a>
+├⍟ Mʏ Nᴀᴍᴇ : <a href=https://t.me/Moviesda_LinkZz{}>{}</a>
 ├⍟ Dᴇᴠᴇʟᴏᴘᴇʀ : <a href={}>ᴏᴡɴᴇʀ</a> 
 ├⍟ Lɪʙʀᴀʀʏ : <a href='https://docs.pyrogram.org/'>ᴘʏʀᴏɢʀᴀᴍ</a>
 ├⍟ Lᴀɴɢᴜᴀɢᴇ : <a href='https://www.python.org/download/releases/3.0/'>ᴘʏᴛʜᴏɴ 𝟹</a> 
@@ -269,7 +269,16 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """<b><a href="https://t.me/Moviesda_LinkZz">{file_name}</a></b>\n\n<b>⚜️ Powered By : <a href="https://t.me/Moviesda_LinkZz">[ 🔹 〽️oviesda Linkz 🔹 ]</a></b>"""
+    CAPTION = """<b><a href="https://t.me/Moviesda_LinkZz"><b>🎬{file_name}</b></a>
+    
+<b><b>╭━━━〔 ✨ ᴊᴏɪɴ ᴜs ✨ 〕━━━╮</b>
+<b>┃</b> 🌟 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a>
+<b>┃</b> 🛡 <a href="https://t.me/+NIiMi0e1p6FmYjM1">@Moviesda_Backup_Office</a>
+<b>┃</b> 🍿 <a href="https://t.me/+o_w2Dp2FdcE5YmRl">@DailyMovieUpdate</a>
+<b>┃</b> 🔎 <a href="https://t.me/Moviesda_search_group_HD">@Movie Requests Group</a>
+<b>╰━━━〔 💫 ᴊᴏɪɴ ᴜs 💫 〕━━━╯</b></b>
+
+<b>🚀 Join Now ➜ <a href="https://t.me/Moviesda_LinkZz">Moviesda_LinkZz</a> ❤️</b></b>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
