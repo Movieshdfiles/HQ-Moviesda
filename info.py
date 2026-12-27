@@ -78,7 +78,7 @@ PREMIUM_USER = [int(user) if id_pattern.search(user) else user for user in envir
 # Social & Community Links
 GRP_LNK = environ.get('GRP_LNK', 'https://t.me/Moviesda_search_group_HD')
 OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/Blackrover03')
-UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+-quOgWE6rx01NWE1')
+UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+V-f7I5ehuzljMzdl')
 
 
 # ==============================================================================
