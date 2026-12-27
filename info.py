@@ -262,9 +262,9 @@ HAS_SSL = is_enabled(getenv('HAS_SSL'), True)
 
 # Public URL construction
 if HAS_SSL:
-    URL = f"https://hq-moviesda.onrender.com{FQDN}/"
+    URL = f"https://empirical-mollee-movieblaster-733853af.cloud.mistral.run{FQDN}/"
 else:
-    URL = f"https://hq-moviesda.onrender.com{FQDN}/" if NO_PORT else f"https://hq-moviesda.onrender.com{FQDN}:{PORT}/"
+    URL = f"https://empirical-mollee-movieblaster-733853af.cloud.mistral.run{FQDN}/" if NO_PORT else f"https://empirical-mollee-movieblaster-733853af.cloud.mistral.run{FQDN}:{PORT}/"
 
 # Operational Performance Parameters
 WORKERS = int(environ.get('WORKERS', '4'))
