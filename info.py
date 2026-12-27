@@ -102,8 +102,8 @@ if not MULTIPLE_DB:
 # 4. BOT MEDIA & UI ASSETS
 # ==============================================================================
 # UI Banner & Poster Images
-PICS_URL = (environ.get('PICS_URL', 'https://files.catbox.moe/dxe65o.jpg https://files.catbox.moe/lzx0e8.jpg https://files.catbox.moe/5xrc8u.jpg')).split()
-PICS = (environ.get('PICS', 'https://files.catbox.moe/dxe65o.jpg https://files.catbox.moe/lzx0e8.jpg https://files.catbox.moe/5xrc8u.jpg')).split()
+PICS_URL = (environ.get('PICS_URL', 'https://iili.io/SJkURJZ2.jpg')).split()
+PICS = (environ.get('PICS', 'https://iili.io/drsSUjSh.jpg https://iili.io/dKM6pxyA.jpg https://iili.io/XjNYUL4H.jpg')).split()
 NOR_IMG = environ.get("NOR_IMG", "https://graph.org/file/e20b5fdaf217252964202.jpg")
 MELCOW_PHOTO = environ.get("MELCOW_PHOTO", "https://graph.org/file/56b5deb73f3b132e2bb73.jpg")
 SPELL_IMG = environ.get("SPELL_IMG", "https://graph.org/file/13702ae26fb05df52667c.jpg")
