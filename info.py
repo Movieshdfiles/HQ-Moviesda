@@ -149,7 +149,7 @@ MSG_ALRT = environ.get('MSG_ALRT', 'Share & Support Us ♥️')
 
 # IMDB Settings
 IMDB = is_enabled(environ.get('IMDB', "True"), True)
-LONG_IMDB_DESCRIPTION = is_enabled(environ.get("LONG_IMDB_DESCRIPTION", "True"), Trute)
+LONG_IMDB_DESCRIPTION = is_enabled(environ.get("LONG_IMDB_DESCRIPTION", "True"), True)
 
 # Languages & Media Qualities Seasons
 LANGUAGES = {
