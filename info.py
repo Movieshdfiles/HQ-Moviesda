@@ -35,9 +35,9 @@ API_HASH = environ.get('API_HASH', '5631e91f55477ccbe38e373643dd11ae')
 BOT_TOKEN = environ.get('BOT_TOKEN', '8524551620:AAG3udoB72RypbfLx3CGc7o6KSoRZw9-qko')
 
 # Pyrogram session name
-SESSION = environ.get('SESSION', 'dreamxbotz_search')
-SESSION_NAME = str(environ.get('SESSION_NAME', 'dreamXBotz'))
-name = str(environ.get('name', 'DREAMXBOTZ'))
+SESSION = environ.get('SESSION', 'Moviesda_search')
+SESSION_NAME = str(environ.get('SESSION_NAME', 'MoviesdaLinkZz'))
+name = str(environ.get('name', 'MOVIESDALINKZZ'))
 
 
 # ==============================================================================
